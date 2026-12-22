@@ -1,0 +1,1056 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>大象精品伊匈园_生态休闲度假园区_亲子研学自然体验</title>
+<meta name="description" content="大象精品伊匈园是集生态休闲、亲子研学、自然科普与度假露营于一体的精品园区，提供四季主题活动、田园餐饮与亲子营地体验。">
+<meta name="keywords" content="大象精品伊匈园,生态休闲度假园区,亲子研学,自然体验,露营">
+<link rel="canonical" href="https://www.daxiangyixongyuan.cn/">
+<meta property="og:title" content="大象精品伊匈园_生态休闲度假园区_亲子研学自然体验">
+<meta property="og:description" content="大象精品伊匈园集生态休闲、亲子研学、自然科普与度假露营于一体，四季主题活动不断。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#146b5c;
+  --brand-dark:#0d4a3f;
+  --brand-light:#e6f4f0;
+  --accent:#e8823a;
+  --accent-soft:#fdf1e6;
+  --ink:#1d2a2e;
+  --ink-soft:#54666b;
+  --line:#dce7e4;
+  --bg:#f5faf8;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(20,107,92,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;font-size:16px;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover{color:var(--accent);}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+.container{width:92%;max-width:1180px;margin:0 auto;}
+section{scroll-margin-top:76px;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-size:1.18rem;font-weight:800;letter-spacing:.5px;color:var(--brand-dark);
+}
+.logo .mark{
+  width:38px;height:38px;border-radius:11px;flex:none;
+  background:linear-gradient(135deg,var(--brand),#2aa58c);
+  color:#fff;display:grid;place-items:center;font-size:1.1rem;font-weight:800;
+  box-shadow:0 4px 12px rgba(20,107,92,.28);
+}
+.nav-toggle{
+  display:none;background:var(--brand-light);border:1px solid var(--line);
+  color:var(--brand-dark);width:44px;height:42px;border-radius:10px;
+  font-size:1.2rem;cursor:pointer;
+}
+.main-nav ul{
+  list-style:none;margin:0;padding:0;display:flex;gap:1.4rem;flex-wrap:wrap;
+}
+.main-nav a{
+  font-size:.95rem;font-weight:600;color:var(--ink-soft);
+  padding:.35rem 0;position:relative;transition:color .25s;
+}
+.main-nav a::after{
+  content:"";position:absolute;left:0;right:100%;bottom:0;height:2px;
+  background:var(--accent);transition:right .28s ease;
+}
+.main-nav a:hover,.main-nav a.active{color:var(--brand-dark);}
+.main-nav a:hover::after,.main-nav a.active::after{right:0;}
+
+/* Hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(115deg,#0d4a3f 0%,#146b5c 45%,#2aa58c 100%);
+}
+.hero::before{
+  content:"";position:absolute;inset:0;
+  background-image:url("https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1600&q=60");
+  background-size:cover;background-position:center;opacity:.26;
+}
+.hero-inner{
+  position:relative;display:grid;grid-template-columns:1.15fr .85fr;
+  gap:2.4rem;align-items:center;padding:4.2rem 0 4.6rem;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.32);
+  padding:.3rem .85rem;border-radius:999px;font-size:.82rem;letter-spacing:1px;
+  margin-bottom:1rem;
+}
+.hero h1{
+  font-size:clamp(1.9rem,4.4vw,3rem);line-height:1.28;margin:0 0 1rem;
+  font-weight:800;letter-spacing:.5px;
+}
+.hero h1 span{color:#ffd9b8;}
+.hero p.lead{font-size:1.02rem;color:#e5f5f1;margin:0 0 1.7rem;max-width:36rem;}
+.hero-actions{display:flex;gap:.85rem;flex-wrap:wrap;}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.78rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .22s,box-shadow .22s,background .22s,color .22s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(232,130,58,.35);}
+.btn-primary:hover{background:#f2914c;color:#fff;transform:translateY(-2px);}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.45);}
+.btn-ghost:hover{background:rgba(255,255,255,.24);color:#fff;transform:translateY(-2px);}
+.hero-card{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);
+  border-radius:20px;padding:1.5rem;backdrop-filter:blur(6px);
+}
+.hero-card h2{font-size:1.05rem;margin:0 0 .9rem;font-weight:700;}
+.hero-stats{display:grid;grid-template-columns:1fr 1fr;gap:1rem;}
+.hero-stats div{background:rgba(255,255,255,.13);border-radius:12px;padding:.8rem .9rem;}
+.hero-stats strong{display:block;font-size:1.42rem;color:#ffd9b8;line-height:1.3;}
+.hero-stats span{font-size:.8rem;color:#d6ece7;}
+
+/* Section shells */
+.section{padding:4rem 0;}
+.section.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+.section-head{max-width:46rem;margin-bottom:2.2rem;}
+.section-head .tag{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:2px;
+  color:var(--brand);background:var(--brand-light);padding:.24rem .8rem;border-radius:999px;margin-bottom:.7rem;
+}
+.section-head h2{font-size:clamp(1.4rem,2.8vw,2rem);margin:0 0 .7rem;font-weight:800;color:var(--brand-dark);}
+.section-head p{margin:0;color:var(--ink-soft);}
+
+/* Cards grid */
+.grid{display:grid;gap:1.3rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);transition:transform .28s,box-shadow .28s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 14px 34px rgba(20,107,92,.16);}
+.card .thumb{aspect-ratio:16/10;overflow:hidden;background:var(--brand-light);}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s;}
+.card:hover .thumb img{transform:scale(1.06);}
+.card-body{padding:1.15rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1;}
+.card-body h3{margin:0 0 .55rem;font-size:1.06rem;color:var(--brand-dark);font-weight:700;}
+.card-body p{margin:0 0 .9rem;font-size:.92rem;color:var(--ink-soft);}
+.card-meta{
+  margin-top:auto;display:flex;align-items:center;justify-content:space-between;
+  gap:.6rem;font-size:.82rem;color:var(--ink-soft);flex-wrap:wrap;
+}
+.badge{
+  display:inline-block;background:var(--accent-soft);color:#b95e1d;
+  border-radius:999px;padding:.1rem .7rem;font-size:.76rem;font-weight:700;
+}
+.ico-btn{
+  display:inline-flex;align-items:center;gap:.3rem;background:var(--brand-light);
+  border:1px solid var(--line);color:var(--brand-dark);border-radius:999px;
+  padding:.28rem .8rem;font-size:.8rem;font-weight:700;cursor:pointer;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.ico-btn:hover{background:#d4ece5;}
+.ico-btn.liked{background:#ffe6d5;border-color:#f5c39f;color:#b95e1d;}
+.ico-btn.saved{background:#e4e9ff;border-color:#bcc8f5;color:#3a4ea8;}
+
+/* Feature strip */
+.feature-list{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;}
+.feature{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.2rem;transition:border-color .25s,transform .25s;
+}
+.feature:hover{border-color:#a9d8cd;transform:translateY(-4px);}
+.feature .icon{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-light);color:var(--brand);font-size:1.25rem;margin-bottom:.8rem;
+}
+.feature h3{margin:0 0 .4rem;font-size:1rem;color:var(--brand-dark);}
+.feature p{margin:0;font-size:.88rem;color:var(--ink-soft);}
+
+/* Filter */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem;
+}
+.chip{
+  background:#fff;border:1px solid var(--line);color:var(--ink-soft);
+  border-radius:999px;padding:.42rem 1.1rem;font-size:.86rem;font-weight:600;cursor:pointer;
+  transition:all .2s;
+}
+.chip:hover{border-color:#9fd2c5;color:var(--brand-dark);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-wrap{margin-left:auto;position:relative;}
+.search-wrap input{
+  width:230px;max-width:100%;padding:.5rem 1rem .5rem 2.2rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;font-size:.88rem;color:var(--ink);
+}
+.search-wrap input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(20,107,92,.12);}
+.search-wrap span{position:absolute;left:.8rem;top:50%;transform:translateY(-50%);color:var(--ink-soft);font-size:.9rem;}
+.empty-tip{display:none;text-align:center;color:var(--ink-soft);padding:2rem 1rem;font-size:.95rem;}
+
+/* Two-column detail */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center;}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);}
+.split h3{font-size:1.22rem;color:var(--brand-dark);margin:0 0 .7rem;}
+.split p{color:var(--ink-soft);font-size:.95rem;margin:0 0 .9rem;}
+.tick-list{list-style:none;padding:0;margin:0 0 .4rem;}
+.tick-list li{
+  position:relative;padding-left:1.6rem;margin-bottom:.55rem;font-size:.93rem;color:var(--ink-soft);
+}
+.tick-list li::before{
+  content:"✓";position:absolute;left:0;top:0;color:var(--brand);font-weight:800;
+}
+
+/* Timeline */
+.timeline{position:relative;padding-left:1.8rem;margin-top:1rem;}
+.timeline::before{
+  content:"";position:absolute;left:.42rem;top:.4rem;bottom:.4rem;width:2px;background:var(--line);
+}
+.tl-item{position:relative;margin-bottom:1.6rem;}
+.tl-item::before{
+  content:"";position:absolute;left:-1.62rem;top:.55rem;width:12px;height:12px;border-radius:50%;
+  background:var(--brand);box-shadow:0 0 0 4px var(--brand-light);
+}
+.tl-item h3{margin:0 0 .3rem;font-size:1rem;color:var(--brand-dark);}
+.tl-item time{display:block;font-size:.8rem;color:var(--accent);font-weight:700;margin-bottom:.25rem;}
+.tl-item p{margin:0;font-size:.92rem;color:var(--ink-soft);}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.8rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;cursor:pointer;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:700;color:var(--brand-dark);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-q .arrow{transition:transform .28s;color:var(--accent);font-size:1.1rem;}
+.faq-item.open .faq-q .arrow{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;padding:0 1.2rem;}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:1.1rem;}
+.faq-a p{margin:0;font-size:.93rem;color:var(--ink-soft);}
+
+/* Comment / community */
+.comment-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;box-shadow:var(--shadow);}
+.comment-box h3{margin:0 0 1rem;font-size:1.05rem;color:var(--brand-dark);}
+.comment-item{display:flex;gap:.9rem;padding:.9rem 0;border-bottom:1px dashed var(--line);}
+.comment-item:last-of-type{border-bottom:0;}
+.avatar{
+  width:42px;height:42px;border-radius:50%;flex:none;display:grid;place-items:center;
+  background:var(--brand-light);color:var(--brand-dark);font-weight:800;font-size:.95rem;
+}
+.comment-item .who{font-size:.88rem;font-weight:700;color:var(--brand-dark);}
+.comment-item .txt{font-size:.9rem;color:var(--ink-soft);margin:.15rem 0 .35rem;}
+.comment-item .time{font-size:.78rem;color:#8aa0a1;}
+.link-btn{background:none;border:0;color:var(--accent);font-size:.82rem;font-weight:700;cursor:pointer;padding:0;}
+.link-btn:hover{text-decoration:underline;}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(115deg,var(--brand-dark),var(--brand));color:#fff;
+  border-radius:22px;padding:2.6rem 2.2rem;display:grid;grid-template-columns:1.4fr auto;
+  gap:1.6rem;align-items:center;box-shadow:0 18px 40px rgba(13,74,63,.28);
+}
+.cta-band h2{margin:0 0 .6rem;font-size:clamp(1.3rem,2.6vw,1.8rem);}
+.cta-band p{margin:0;color:#d8efea;font-size:.95rem;}
+.cta-band .btn-primary{white-space:nowrap;}
+
+/* Footer */
+.site-footer{background:#0b3c34;color:#bcd9d3;padding:3rem 0 1.6rem;margin-top:3rem;}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:2rem;}
+.footer-grid h4{color:#fff;font-size:.98rem;margin:0 0 .9rem;}
+.footer-grid p,.footer-grid li{font-size:.88rem;line-height:1.9;color:#a8c9c2;}
+.footer-grid ul{list-style:none;padding:0;margin:0;}
+.footer-grid a{color:#a8c9c2;}
+.footer-grid a:hover{color:#ffd9b8;}
+.copyright{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2.2rem;padding-top:1.2rem;
+  font-size:.82rem;color:#8fb3ac;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,1.4rem);
+  background:#123c35;color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;font-weight:600;opacity:0;pointer-events:none;
+  transition:opacity .28s,transform .28s;z-index:120;box-shadow:0 8px 24px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* Back to top */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(20,107,92,.35);opacity:0;pointer-events:none;
+  transition:opacity .3s,transform .3s;z-index:100;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-dark);}
+
+/* Modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(11,60,52,.55);display:grid;place-items:center;
+  padding:1.2rem;opacity:0;pointer-events:none;transition:opacity .28s;z-index:130;
+}
+.modal-mask.show{opacity:1;pointer-events:auto;}
+.modal{
+  background:#fff;border-radius:20px;max-width:460px;width:100%;padding:1.6rem;
+  box-shadow:0 22px 50px rgba(0,0,0,.28);transform:translateY(14px);transition:transform .28s;
+}
+.modal-mask.show .modal{transform:translateY(0);}
+.modal h3{margin:0 0 .8rem;color:var(--brand-dark);font-size:1.12rem;}
+.modal p{font-size:.92rem;color:var(--ink-soft);margin:0 0 1rem;}
+.modal .close{
+  float:right;background:none;border:0;font-size:1.2rem;color:var(--ink-soft);cursor:pointer;line-height:1;
+}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:3.2rem 0 3.6rem;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .feature-list{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  html{font-size:15px;}
+  .nav-toggle{display:block;}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:0 12px 26px rgba(20,107,92,.12);
+    max-height:0;overflow:hidden;transition:max-height .32s ease;
+  }
+  .main-nav.open{max-height:340px;}
+  .main-nav ul{flex-direction:column;gap:0;padding:.4rem 4%;}
+  .main-nav li{border-bottom:1px dashed var(--line);}
+  .main-nav li:last-child{border-bottom:0;}
+  .main-nav a{display:block;padding:.85rem 0;font-size:.95rem;}
+  .section{padding:2.8rem 0;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .feature-list{grid-template-columns:1fr;}
+  .split{grid-template-columns:1fr;gap:1.4rem;}
+  .cta-band{grid-template-columns:1fr;padding:2rem 1.4rem;text-align:left;}
+  .footer-grid{grid-template-columns:1fr;gap:1.4rem;}
+  .search-wrap{margin-left:0;width:100%;}
+  .search-wrap input{width:100%;}
+  .hero-stats{grid-template-columns:1fr 1fr;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="大象精品伊匈园首页">
+      <span class="mark" aria-hidden="true">象</span>
+      大象精品伊匈园
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro" class="nav-link">园区概览</a></li>
+        <li><a href="#highlights" class="nav-link">核心体验</a></li>
+        <li><a href="#programs" class="nav-link">四季活动</a></li>
+        <li><a href="#zone" class="nav-link">园区分区</a></li>
+        <li><a href="#news" class="nav-link">园区动态</a></li>
+        <li><a href="#faq" class="nav-link">常见问题</a></li>
+        <li><a href="#contact" class="nav-link">到访预约</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-inner">
+      <div>
+        <span class="eyebrow">生态休闲 · 亲子研学 · 自然生活</span>
+        <h1 id="hero-title">大象精品伊匈园：把<span>自然与陪伴</span>还给孩子和家人的精品园区</h1>
+        <p class="lead">大象精品伊匈园坐落于城市近郊的缓坡丘陵之间，以生态保育为底色，以亲子研学与度假露营为主轴，用一整年的节律安排四季主题活动。走进园区，你会遇见成片的草甸、林下步道、农耕课堂与星空营地，把匆忙的周末重新还给生活。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#programs">查看四季活动</a>
+          <a class="btn btn-ghost" href="#contact">预约到访</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="园区数据概览">
+        <h2>园区数据一览</h2>
+        <div class="hero-stats">
+          <div><strong>386</strong><span>亩生态园区</span></div>
+          <div><strong>12</strong><span>个主题活动分区</span></div>
+          <div><strong>48</strong><span>组亲子研学课程</span></div>
+          <div><strong>4.9</strong><span>访客综合好评</span></div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- Intro -->
+  <section class="section" id="intro" aria-labelledby="intro-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">园区概览</span>
+        <h2 id="intro-title">一座以“慢下来”为核心价值的精品园区</h2>
+        <p>大象精品伊匈园从规划之初就明确了方向：不做密集的人造景观，而是保留原有的地形与植被肌理，让建筑与步道退到自然之后。园区由生态草甸区、林下探秘区、农耕体验区、亲子营地区、滨水休憩区与自然课堂区共同组成，各分区之间以栈道与树荫串联，步行一圈约需九十分钟，节奏从容，适合三代同行的家庭出行。</p>
+      </div>
+
+      <div class="feature-list">
+        <article class="feature">
+          <div class="icon" aria-hidden="true">🌿</div>
+          <h3>生态优先的规划</h3>
+          <p>园区保留原有乔木与湿地，步道架空铺设，减少对土壤的扰动，为鸟虫与小型动物留出栖息走廊。</p>
+        </article>
+        <article class="feature">
+          <div class="icon" aria-hidden="true">🎒</div>
+          <h3>亲子研学体系</h3>
+          <p>按年龄段设计自然观察、农事体验、手工创作三类课程，每一次到访都能带走一件亲手完成的作品。</p>
+        </article>
+        <article class="feature">
+          <div class="icon" aria-hidden="true">⛺</div>
+          <h3>露营与度假</h3>
+          <p>星空营地可容纳家庭帐篷与轻奢天幕，配套独立卫浴与热水供应，夜宿园区，听一夜虫鸣。</p>
+        </article>
+        <article class="feature">
+          <div class="icon" aria-hidden="true">🍲</div>
+          <h3>田园餐饮</h3>
+          <p>食材以园区自产的时令蔬果与周边农场的禽蛋为主，明厨现做，口味清淡，适合带孩子共同用餐。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Highlights -->
+  <section class="section alt" id="highlights" aria-labelledby="high-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">核心体验</span>
+        <h2 id="high-title">在大象精品伊匈园，值得反复到访的六件小事</h2>
+        <p>我们把园区体验拆解为可以独立完成的单元，无论你只停留半天，还是安排两日一夜，都能拼出属于自己的行程。</p>
+      </div>
+
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=800&q=60" alt="大象精品伊匈园林下步道与阳光穿透树冠的景象" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>林下探秘步道</h3>
+            <p>全长约两公里的架空木栈道穿行于次生林之间，沿途设置十二处自然观察点，配有可翻看的图解牌，沿途可辨认三十余种乡土植物。</p>
+            <div class="card-meta">
+              <span class="badge">每日开放</span>
+              <button class="ico-btn like-btn" data-like="0" aria-label="为林下探秘步道点赞">👍 <span class="count">126</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=800&q=60" alt="大象精品伊匈园生态草甸区连绵起伏的绿色草地" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>生态草甸放空区</h3>
+            <p>一片不设围栏的开阔草甸，允许孩子奔跑、放风筝、躺下看云。草甸实行轮休制，每次只开放一部分草皮，让植被有机会自我修复。</p>
+            <div class="card-meta">
+              <span class="badge">推荐亲子</span>
+              <button class="ico-btn like-btn" data-like="0" aria-label="为生态草甸放空区点赞">👍 <span class="count">98</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=800&q=60" alt="大象精品伊匈园农耕体验区种植的时令蔬菜与耕作田地" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>农耕体验田</h3>
+            <p>按二十四节气排布农事活动，从翻土、育苗、移栽到采收，参与者可以认领一小块自留地，用一年的时间见证一畦菜地完整的生长周期。</p>
+            <div class="card-meta">
+              <span class="badge">需预约</span>
+              <button class="ico-btn like-btn" data-like="0" aria-label="为农耕体验田点赞">👍 <span class="count">87</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?auto=format&fit=crop&w=800&q=60" alt="大象精品伊匈园星空营地夜间亮灯的帐篷与天幕" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>星空营地</h3>
+            <p>营地分设家庭帐篷区、天幕活动区与公共厨房区，夜间可开展观星、露天电影与篝火讲述会，营位之间保持足够间距以保护私密性。</p>
+            <div class="card-meta">
+              <span class="badge">夜宿体验</span>
+              <button class="ico-btn like-btn" data-like="0" aria-label="为星空营地点赞">👍 <span class="count">154</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=800&q=60" alt="大象精品伊匈园自然课堂内开展手工创作活动的工作台" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>自然课堂</h3>
+            <p>半开放式的木构教室，配备放大镜、标本盒与拓印工具。课程以“观察—记录—表达”为路径，鼓励孩子把看到的细节讲给同伴听。</p>
+            <div class="card-meta">
+              <span class="badge">周末开课</span>
+              <button class="ico-btn like-btn" data-like="0" aria-label="为自然课堂点赞">👍 <span class="count">112</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=800&q=60" alt="大象精品伊匈园滨水休憩区清晨水面的薄雾与栈桥" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>滨水休憩区</h3>
+            <p>沿着水岸设置木质平台与遮阳廊架，清晨最适合散步，傍晚适合静坐。水域维持自然驳岸，岸边留有水鸟停歇的浅滩与芦苇带。</p>
+            <div class="card-meta">
+              <span class="badge">全天开放</span>
+              <button class="ico-btn like-btn" data-like="0" aria-label="为滨水休憩区点赞">👍 <span class="count">76</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Program filter -->
+  <section class="section" id="programs" aria-labelledby="prog-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">四季活动</span>
+        <h2 id="prog-title">按季节筛选，挑选适合你的一次到访</h2>
+        <p>园区活动随节气轮转，春耕、夏夜、秋收、冬藏各有主题。你可以按季节标签筛选，也可以直接输入关键词查找感兴趣的活动形式。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="活动筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="spring">春 · 耕种</button>
+        <button class="chip" data-filter="summer">夏 · 夜营</button>
+        <button class="chip" data-filter="autumn">秋 · 丰收</button>
+        <button class="chip" data-filter="winter">冬 · 藏趣</button>
+        <div class="search-wrap">
+          <span aria-hidden="true">🔍</span>
+          <input type="search" id="progSearch" placeholder="搜索活动关键词" aria-label="搜索园区活动">
+        </div>
+      </div>
+
+      <div class="grid grid-3" id="progGrid">
+        <article class="card prog-card" data-season="spring" data-words="春耕 育苗 亲子 农耕 播种">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1523348837708-15d4a09cfac2?auto=format&fit=crop&w=800&q=60" alt="大象精品伊匈园春季育苗活动中小朋友在苗床旁播种" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>春分育苗营</h3>
+            <p>从辨认种子开始，孩子亲手填土、播种、标注名牌，并在两周后回访观察发芽情况。课程附赠一份生长记录本。</p>
+            <div class="card-meta"><span class="badge">春季限定</span><span>每场 20 组家庭</span></div>
+          </div>
+        </article>
+
+        <article class="card prog-card" data-season="summer" data-words="夏夜 露营 观星 萤火 篝火">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1478131143081-80f7f84ca84d?auto=format&fit=crop&w=800&q=60" alt="大象精品伊匈园夏夜星空营地中的家庭帐篷与灯火" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>夏夜观星露营</h3>
+            <p>傍晚搭建天幕，入夜后由自然导师带领辨认夏季星座，配合草地静听夜虫声，是一次安静而完整的夜间自然课。</p>
+            <div class="card-meta"><span class="badge">夏季限定</span><span>含晚餐与早餐</span></div>
+          </div>
+        </article>
+
+        <article class="card prog-card" data-season="autumn" data-words="秋收 采收 稻谷 手工 丰收">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1500937386664-56d1dfef3854?auto=format&fit=crop&w=800&q=60" alt="大象精品伊匈园秋收活动中成片金黄稻田与收割的农具" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>秋收体验日</h3>
+            <p>跟随农户下田采收，学习分辨成熟度与正确采收手法，午后把收获的谷物做成谷物画与稻草小物件。</p>
+            <div class="card-meta"><span class="badge">秋季限定</span><span>含田园午餐</span></div>
+          </div>
+        </article>
+
+        <article class="card prog-card" data-season="winter" data-words="冬天 手工 剪纸 炉火 藏趣">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1483664852095-d6cc6870702d?auto=format&fit=crop&w=800&q=60" alt="大象精品伊匈园冬季自然课堂里窗边的手工制作场景" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>冬藏手作季</h3>
+            <p>以干果、枝条、松果为材料制作冬季挂饰，课堂设在有火炉的木屋里，边做手工边听老师讲述冬季物候。</p>
+            <div class="card-meta"><span class="badge">冬季限定</span><span>室内暖房</span></div>
+          </div>
+        </article>
+
+        <article class="card prog-card" data-season="spring" data-words="林间 徒步 观鸟 自然 春季">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=800&q=60" alt="大象精品伊匈园春季林间观鸟活动中使用的望远镜与树影" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>林间观鸟导览</h3>
+            <p>携带望远镜沿林下步道慢行，在导师指引下辨识常见留鸟与候鸟，学习用声音记录鸟类的方法。</p>
+            <div class="card-meta"><span class="badge">春季限定</span><span>提供望远镜</span></div>
+          </div>
+        </article>
+
+        <article class="card prog-card" data-season="summer" data-words="扎染 植物 染布 手作 夏日">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=60" alt="大象精品伊匈园植物染课堂中晾晒的蓝染布料" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>植物染体验课</h3>
+            <p>采集园区可用的植物叶片，学习浸染与扎染的基础技法，把一块白布做成属于自己的夏日方巾。</p>
+            <div class="card-meta"><span class="badge">夏季限定</span><span>作品可带走</span></div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的活动，换个季节标签或关键词试试看。</p>
+    </div>
+  </section>
+
+  <!-- Zone -->
+  <section class="section alt" id="zone" aria-labelledby="zone-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">园区分区</span>
+        <h2 id="zone-title">六个分区，拼出一整天的园区动线</h2>
+        <p>大象精品伊匈园的分区并不严格隔离，而是以流线衔接。建议上午先到农耕体验区与自然课堂，午后转入草甸与林下，傍晚在滨水区看落日，夜里回到星空营地。</p>
+      </div>
+
+      <div class="split">
+        <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=900&q=60" alt="大象精品伊匈园园区鸟瞰视角下的草甸与林地步道" loading="lazy">
+        <div>
+          <h3>从入口到营地的完整动线</h3>
+          <p>入园后首先抵达游客服务中心，此处提供导览图、储物柜与婴儿车借用。沿主路向东北方向步行约六分钟进入生态草甸区，这里是全园最开阔的地段；继续前行穿过林带即达农耕体验区与自然课堂，两处场地相邻，适合安排半日课程；下午可沿栈道转向滨水休憩区，落日时分的视野最佳；入夜前抵达星空营地，完成一天的行程闭环。</p>
+          <ul class="tick-list">
+            <li>入口设置无障碍通道，轮椅与婴儿车全程可行</li>
+            <li>各分区均设补水点与遮阳休息座椅</li>
+            <li>夜间步道配备低位照明，不干扰星空观赏</li>
+            <li>服务中心提供雨具租赁与应急药品</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- News / timeline -->
+  <section class="section" id="news" aria-labelledby="news-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">园区动态</span>
+        <h2 id="news-title">大象精品伊匈园近期资讯</h2>
+        <p>园区会定期更新设施、课程与主题活动信息，欢迎持续关注这里的四季变化。</p>
+      </div>
+
+      <div class="timeline">
+        <article class="tl-item">
+          <time datetime="2026-11-20">2026 年 11 月 20 日</time>
+          <h3>冬季手作课程开放报名</h3>
+          <p>冬藏手作季共设八个场次，主题涵盖松果挂饰、枝条编织与干果相框，每场控制在十二组家庭以内，课程时长为九十分钟。</p>
+        </article>
+        <article class="tl-item">
+          <time datetime="2026-10-18">2026 年 10 月 18 日</time>
+          <h3>林下步道完成第二段补充解说牌</h3>
+          <p>新增六块可翻看式图解牌，重点介绍林下蕨类与常见鸟巢位置，方便亲子家庭在步道上进行自主观察，不必完全依赖导览。</p>
+        </article>
+        <article class="tl-item">
+          <time datetime="2026-09-09">2026 年 9 月 9 日</time>
+          <h3>秋收体验日累计接待逾四千人次</h3>
+          <p>本季秋收活动共举办十四场，参与者以家庭出行为主。不少游客在体验后选择认领小块自留地，持续参与后续的翻土与种植。</p>
+        </article>
+        <article class="tl-item">
+          <time datetime="2026-08-02">2026 年 8 月 2 日</time>
+          <h3>星空营地新增公共厨房与洗漱区</h3>
+          <p>为提升夜宿体验，营地区域扩建了公共厨房与洗漱区，配备热水与分类回收设施，同时保留原有营位的间距与视线通透。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section alt" id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">常见问题</span>
+        <h2 id="faq-title">关于到访大象精品伊匈园的常见疑问</h2>
+        <p>以下内容整理了访客在预约、交通、活动与用餐方面最常提出的问题，若仍有疑问可通过页面底部联系方式咨询。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">园区是否需要提前预约？ <span class="arrow" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>日常入园可现场购票，但研学课程、星空营地与农耕体验田需提前预约。建议至少提前三日通过电话或在线表单确认名额，旺季周末建议提前一周。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">园区适合多大的孩子参与？ <span class="arrow" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>自然观察与手工课程面向三岁至十二岁的儿童设计，按年龄段分为小班与大班；农耕与露营活动建议六岁以上参与，低龄儿童需家长全程陪同。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">园区内是否提供餐饮？ <span class="arrow" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>园区设有一处田园食堂，提供以时令蔬果为主的简餐与套餐，午餐时段需要排队，建议错峰用餐。也可自带餐食在草甸区指定的野餐位享用。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">雨雪天气活动是否照常进行？ <span class="arrow" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>小雨天气下课程改至自然课堂的木屋与廊下进行，活动照常；遇大雨、大风或高温橙色预警，园区将提前通知改期或全额退费，具体以预约时登记的联系方式为准。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">自驾前往园区如何停车？ <span class="arrow" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>园区入口处设有地面停车场，车位约一百二十个，节假日期间会开放备用场地。停车场至游客服务中心步行约三分钟，沿途设有无障碍坡道。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Community -->
+  <section class="section" id="community" aria-labelledby="comm-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">访客分享</span>
+        <h2 id="comm-title">来过的人，都说些什么</h2>
+        <p>以下留言摘录自园区访客反馈，我们把真实的感受留在这里，也欢迎你写下自己的园区记忆。</p>
+      </div>
+
+      <div class="grid grid-2">
+        <div class="comment-box">
+          <h3>访客留言</h3>
+          <div class="comment-item">
+            <div class="avatar" aria-hidden="true">林</div>
+            <div>
+              <div class="who">林女士 · 亲子家庭</div>
+              <p class="txt">草甸区太舒服了，孩子跑了一下午，我们在树荫下坐了一下午。自然课堂的老师很有耐心，讲解的时候会蹲下来和孩子说话。</p>
+              <span class="time">2026-10-05</span>
+              <button class="link-btn copy-link" data-copy="https://www.daxiangyixongyuan.cn/#community">复制链接</button>
+            </div>
+          </div>
+          <div class="comment-item">
+            <div class="avatar" aria-hidden="true">周</div>
+            <div>
+              <div class="who">周先生 · 露营爱好者</div>
+              <p class="txt">营地规划得挺克制，营位之间距离够，晚上看星星几乎没有光污染。公共厨房很干净，第二天早上还煮了粥。</p>
+              <span class="time">2026-09-22</span>
+              <button class="link-btn copy-link" data-copy="https://www.daxiangyixongyuan.cn/#community">复制链接</button>
+            </div>
+          </div>
+          <div class="comment-item">
+            <div class="avatar" aria-hidden="true">许</div>
+            <div>
+              <div class="who">许同学 · 研学团体</div>
+              <p class="txt">秋收那天我们班一起去的，第一次知道稻谷割下来还要脱粒。回来之后写了一篇观察日记，比平时作文认真多了。</p>
+              <span class="time">2026-09-15</span>
+              <button class="link-btn copy-link" data-copy="https://www.daxiangyixongyuan.cn/#community">复制链接</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="comment-box">
+          <h3>互动与收藏</h3>
+          <p style="font-size:.92rem;color:var(--ink-soft);margin-top:0;">把你喜欢的园区体验加入收藏，方便下次到访时快速查看。也可以为页面点赞，让更多家庭看到大象精品伊匈园。</p>
+          <div style="display:flex;gap:.7rem;flex-wrap:wrap;margin:1rem 0;">
+            <button class="ico-btn" id="likePage" aria-label="为页面点赞">❤️ 喜欢 <span id="likeCount">312</span></button>
+            <button class="ico-btn" id="savePage" aria-label="收藏本页面">⭐ 收藏</button>
+            <button class="ico-btn" id="sharePage" aria-label="分享本页面">💬 分享</button>
+          </div>
+          <p style="font-size:.85rem;color:var(--ink-soft);margin:0;">收藏状态会保留在当前浏览器中，刷新页面后依然有效。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section" id="contact" aria-labelledby="cta-title">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2 id="cta-title">计划一次到访大象精品伊匈园的行程</h2>
+          <p>留下你的到访日期与人数，我们会为你推荐合适的课程与营位安排，并在一个工作日内回电确认。</p>
+        </div>
+        <button class="btn btn-primary" id="openModal">预约到访</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>大象精品伊匈园</h4>
+        <p>以生态保育为底色，以亲子研学与度假露营为主轴的精品休闲园区。我们相信，一次从容的到访，胜过十次匆忙的打卡。</p>
+      </div>
+      <div>
+        <h4>园区分区</h4>
+        <ul>
+          <li><a href="#zone">生态草甸区</a></li>
+          <li><a href="#zone">林下探秘区</a></li>
+          <li><a href="#zone">农耕体验区</a></li>
+          <li><a href="#zone">星空营地区</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务信息</h4>
+        <ul>
+          <li><a href="#programs">四季活动预约</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#news">园区动态</a></li>
+          <li><a href="#community">访客分享</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li>预约热线：400-888-6612</li>
+          <li>到访地址：生态休闲度假区迎客大道 88 号</li>
+          <li>开放时间：09:00 — 21:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 大象精品伊匈园 保留所有权利</span>
+      <span>生态休闲 · 亲子研学 · 自然体验</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="close" id="closeModal" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">预约到访大象精品伊匈园</h3>
+    <p>请填写到访信息，我们会在一个工作日内与您联系确认课程与营位安排。前台咨询电话：400-888-6612。</p>
+    <form id="bookForm">
+      <label style="display:block;font-size:.86rem;color:var(--ink-soft);margin-bottom:.3rem;">您的称呼
+        <input type="text" required placeholder="例如：王女士" style="width:100%;padding:.6rem .8rem;border:1px solid var(--line);border-radius:10px;margin:.3rem 0 .9rem;font-family:inherit;">
+      </label>
+      <label style="display:block;font-size:.86rem;color:var(--ink-soft);margin-bottom:.3rem;">到访日期
+        <input type="date" required style="width:100%;padding:.6rem .8rem;border:1px solid var(--line);border-radius:10px;margin:.3rem 0 .9rem;font-family:inherit;">
+      </label>
+      <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">提交预约</button>
+    </form>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TouristAttraction",
+  "name": "大象精品伊匈园",
+  "description": "大象精品伊匈园是集生态休闲、亲子研学、自然科普与度假露营于一体的精品园区。",
+  "url": "https://www.daxiangyixongyuan.cn/",
+  "telephone": "400-888-6612",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "迎客大道 88 号",
+    "addressLocality": "生态休闲度假区",
+    "addressCountry": "CN"
+  },
+  "openingHours": "Mo-Su 09:00-21:00",
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.9",
+    "reviewCount": "312"
+  }
+}
+</script>
+
+<script>
+(function(){
+  'use strict';
+
+  /* Toast helper */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* Mobile nav toggle */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* Active nav on scroll */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav-link'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function onScrollActive(){
+    var pos = window.scrollY + 120;
+    var idx = 0;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos) idx = i;
+    });
+    navLinks.forEach(function(a,i){
+      a.classList.toggle('active', i === idx);
+    });
+    var toTop = document.getElementById('toTop');
+    toTop.classList.toggle('show', window.scrollY > 520);
+  }
+  window.addEventListener('scroll', onScrollActive, {passive:true});
+  onScrollActive();
+
+  /* Back to top */
+  document.getElementById('toTop').addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* Activity filter + search */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var progCards = Array.prototype.slice.call(document.querySelectorAll('.prog-card'));
+  var searchInput = document.getElementById('progSearch');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    progCards.forEach(function(card){
+      var season = card.getAttribute('data-season');
+      var words = card.getAttribute('data-words') || '';
+      var text = (card.textContent + ' ' + words).toLowerCase();
+      var okSeason = (activeFilter === 'all') || (season === activeFilter);
+      var okKw = kw === '' || text.indexOf(kw) > -1;
+      var show = okSeason && okKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* Like buttons on cards */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.count');
+      var n = parseInt(countEl.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      countEl.textContent = liked ? n + 1 : n - 1;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    });
+  });
+
+  /* Page like */
+  var likePage = document.getElementById('likePage');
+  var likeCount = document.getElementById('likeCount');
+  var pageLiked = false;
+  likePage.addEventListener('click', function(){
+    var base = 312;
+    pageLiked = !pageLiked;
+    likePage.classList.toggle('liked', pageLiked);
+    likeCount.textContent = pageLiked ? base + 1 : base;
+    showToast(pageLiked ? '感谢你的喜欢！' : '已取消喜欢');
+  });
+
+  /* Save / favorite */
+  var savePage = document.getElementById('savePage');
+  var saved = false;
+  try{ saved = localStorage.getItem('dxyx_saved') === '1'; }catch(e){}
+  function renderSave(){
+    savePage.classList.toggle('saved', saved);
+    savePage.innerHTML = saved ? '⭐ 已收藏' : '⭐ 收藏';
+    savePage.setAttribute('aria-pressed', saved ? 'true' : 'false');
+  }
+  renderSave();
+  savePage.addEventListener('click', function(){
+    saved = !saved;
+    try{ localStorage.setItem('dxyx_saved', saved ? '1' : '0'); }catch(e){}
+    renderSave();
+    showToast(saved ? '已加入收藏，下次到访快速查看' : '已取消收藏');
+  });
+
+  /* Share */
+  document.getElementById('sharePage').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.share){
+      navigator.share({title:'大象精品伊匈园', text:'生态休闲 · 亲子研学 · 自然体验', url:url}).catch(function(){});
+    }else if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('分享链接已复制到剪贴板');
+      }).catch(function(){ showToast('请手动复制地址栏链接分享'); });
+    }else{
+      showToast('请手动复制地址栏链接分享');
+    }
+  });
+
+  /* Copy link buttons */
+  document.querySelectorAll('.copy-link').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var txt = btn.getAttribute('data-copy');
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(txt).then(function(){ showToast('链接已复制'); });
+      }else{
+        showToast('链接：' + txt);
+      }
+    });
+  });
+
+  /* FAQ accordion */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* Booking modal */
+  var modalMask = document.getElementById('modalMask');
+  document.getElementById('openModal').addEventListener('click', function(){
+    modalMask.classList.add('show');
+    document.getElementById('closeModal').focus();
+  });
+  document.getElementById('closeModal').addEventListener('click', function(){
+    modalMask.classList.remove('show');
+  });
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask) modalMask.classList.remove('show');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') modalMask.classList.remove('show');
+  });
+  document.getElementById('bookForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    modalMask.classList.remove('show');
+    e.target.reset();
+    showToast('预约信息已提交，我们会尽快与您联系');
+  });
+})();
+</script>
+</body>
+</html>
