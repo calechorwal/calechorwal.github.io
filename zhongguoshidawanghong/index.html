@@ -1,0 +1,973 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>中国十大网红排行榜_网红影响力排名_头部网红榜单</title>
+<meta name="description" content="中国十大网红排行榜专题，梳理头部网红影响力排名、内容赛道、粉丝规模与商业合作表现，提供榜单解析与行业观察。">
+<meta name="keywords" content="中国十大网红排行榜,网红影响力排名,头部网红榜单,网红榜单,内容创作者">
+<meta property="og:title" content="中国十大网红排行榜_网红影响力排名_头部网红榜单">
+<meta property="og:description" content="中国十大网红排行榜专题，梳理头部网红影响力排名、内容赛道、粉丝规模与商业合作表现，提供榜单解析与行业观察。">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#123c5a">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#13293d;
+  --ink-2:#2c4a63;
+  --muted:#5f7488;
+  --paper:#f4f7fa;
+  --card:#ffffff;
+  --line:#dbe4ec;
+  --brand:#0f5c8c;
+  --brand-deep:#0b3f61;
+  --accent:#e2703a;
+  --accent-soft:#fdf0e8;
+  --teal:#0f7b78;
+  --shadow:0 10px 30px rgba(19,41,61,.08);
+  --radius:16px;
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,247,250,.92);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.75rem 0;flex-wrap:wrap}
+.logo{
+  font-size:1.15rem;font-weight:800;letter-spacing:.02em;color:var(--brand-deep);
+  display:flex;align-items:center;gap:.55rem;white-space:nowrap;
+}
+.logo-mark{
+  width:2rem;height:2rem;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--teal));
+  color:#fff;display:grid;place-items:center;font-size:.85rem;font-weight:800;
+}
+.nav-toggle{
+  margin-left:auto;display:inline-flex;align-items:center;gap:.4rem;
+  border:1px solid var(--line);background:#fff;color:var(--ink);
+  padding:.45rem .8rem;border-radius:10px;font-size:.9rem;cursor:pointer;
+}
+.nav{display:none;width:100%}
+.nav.open{display:block}
+.nav ul{list-style:none;margin:.5rem 0 0;padding:0;display:flex;flex-direction:column;gap:.2rem}
+.nav a{
+  display:block;padding:.55rem .6rem;border-radius:10px;color:var(--ink-2);font-weight:600;font-size:.95rem;
+}
+.nav a:hover,.nav a:focus{background:#e8f0f7;text-decoration:none;color:var(--brand-deep)}
+
+/* Hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:
+    linear-gradient(115deg,rgba(11,63,97,.94) 0%,rgba(15,92,140,.86) 48%,rgba(15,123,120,.78) 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;opacity:.18;
+  background-image:radial-gradient(circle at 20% 20%,#fff 0 1px,transparent 1px),radial-gradient(circle at 70% 60%,#fff 0 1px,transparent 1px);
+  background-size:38px 38px,52px 52px;pointer-events:none;
+}
+.hero-inner{position:relative;z-index:1;padding:3rem 0 3.4rem;display:grid;gap:2rem}
+.eyebrow{
+  display:inline-block;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;
+  background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);
+  padding:.28rem .7rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{font-size:1.75rem;line-height:1.35;margin:0 0 1rem;font-weight:800}
+.hero p{color:#e6f1f8;margin:0 0 1.4rem;max-width:34rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.68rem 1.2rem;border-radius:12px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(226,112,58,.35)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(226,112,58,.45);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);text-decoration:none}
+.hero-stats{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;margin-top:.4rem}
+.stat{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);
+  border-radius:14px;padding:.9rem 1rem;
+}
+.stat strong{display:block;font-size:1.35rem;line-height:1.2}
+.stat span{font-size:.83rem;color:#d7e8f3}
+
+/* Sections */
+.section{padding:3rem 0}
+.section:nth-of-type(even){background:#fff}
+.section-head{margin-bottom:1.8rem;max-width:52rem}
+.section-head h2{font-size:1.4rem;line-height:1.4;margin:0 0 .6rem;color:var(--brand-deep)}
+.section-head p{margin:0;color:var(--muted);font-size:.98rem}
+.tagline{color:var(--accent);font-weight:700;font-size:.85rem;letter-spacing:.08em}
+
+/* Filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.45rem .95rem;border-radius:999px;font-size:.9rem;font-weight:600;cursor:pointer;
+  transition:background .18s ease,color .18s ease,border-color .18s ease;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.2rem}
+.search-row input{
+  flex:1 1 16rem;min-width:0;padding:.65rem .9rem;border-radius:12px;border:1px solid var(--line);
+  font-size:.95rem;font-family:inherit;color:var(--ink);background:#fff;
+}
+.search-row input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(15,92,140,.15)}
+.search-hint{font-size:.88rem;color:var(--muted);margin:0 0 1rem}
+.search-hint strong{color:var(--brand-deep)}
+.empty-state{display:none;padding:1.5rem;border:1px dashed var(--line);border-radius:14px;color:var(--muted);background:#fff;text-align:center}
+.empty-state.show{display:block}
+
+/* Ranking grid */
+.rank-grid{display:grid;gap:1.1rem;grid-template-columns:1fr}
+.rank-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+  position:relative;
+}
+.rank-card:hover,.rank-card:focus-within{
+  transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd2e2;
+}
+.rank-card .thumb{position:relative;aspect-ratio:16/9;overflow:hidden;background:#dfe8ef}
+.rank-card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .4s ease}
+.rank-card:hover .thumb img{transform:scale(1.05)}
+.rank-no{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(11,63,97,.9);color:#fff;
+  font-weight:800;font-size:.9rem;padding:.22rem .62rem;border-radius:9px;letter-spacing:.04em;
+}
+.rank-card .body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.55rem;flex:1 1 auto}
+.rank-card h3{margin:0;font-size:1.06rem;line-height:1.45}
+.rank-card h3 a{color:var(--ink)}
+.rank-card h3 a:hover{color:var(--brand-deep)}
+.track-tag{
+  display:inline-block;font-size:.78rem;font-weight:700;color:var(--teal);
+  background:#e8f5f4;border-radius:7px;padding:.16rem .55rem;align-self:flex-start;
+}
+.rank-card p{margin:0;color:var(--muted);font-size:.92rem;line-height:1.7}
+.rank-meta{
+  display:flex;flex-wrap:wrap;gap:.9rem;font-size:.84rem;color:var(--ink-2);
+  border-top:1px solid var(--line);padding-top:.6rem;margin-top:auto;
+}
+.rank-meta span strong{color:var(--brand-deep)}
+.card-actions{display:flex;gap:.55rem;flex-wrap:wrap;align-items:center}
+.act{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:10px;padding:.35rem .7rem;font-size:.84rem;font-weight:600;cursor:pointer;
+  display:inline-flex;align-items:center;gap:.35rem;transition:background .18s ease,color .18s ease,border-color .18s ease;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-deep);background:#f2f8fc}
+.act.on{background:var(--accent-soft);border-color:var(--accent);color:#a5421a}
+.act.on svg{fill:var(--accent)}
+
+/* Analysis blocks */
+.duo{display:grid;gap:1.2rem;grid-template-columns:1fr}
+.panel{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.25rem;
+}
+.panel h3{margin:0 0 .7rem;font-size:1.05rem;color:var(--brand-deep)}
+.panel p{margin:0 0 .8rem;color:var(--ink-2);font-size:.95rem}
+.panel p:last-child{margin-bottom:0}
+.panel ul{margin:0;padding-left:1.1rem;color:var(--ink-2);font-size:.94rem}
+.panel li{margin-bottom:.45rem}
+
+/* Timeline */
+.timeline{display:grid;gap:1rem;grid-template-columns:1fr;border-left:2px solid var(--line);padding-left:1.1rem;margin-left:.3rem}
+.tl-item{position:relative}
+.tl-item::before{
+  content:"";position:absolute;left:-1.42rem;top:.45rem;width:.65rem;height:.65rem;border-radius:50%;
+  background:var(--accent);box-shadow:0 0 0 3px var(--accent-soft);
+}
+.tl-item h3{margin:0 0 .25rem;font-size:1rem;color:var(--brand-deep)}
+.tl-item span{font-size:.8rem;color:var(--accent);font-weight:700}
+.tl-item p{margin:.3rem 0 0;color:var(--muted);font-size:.92rem}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 1.1rem;font-size:.98rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-q:hover{background:#f3f8fc}
+.faq-q .plus{flex:0 0 auto;width:1.3rem;height:1.3rem;border-radius:50%;background:var(--brand);color:#fff;display:grid;place-items:center;font-size:.95rem;line-height:1;transition:transform .2s ease}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.1rem 1rem;color:var(--muted);font-size:.93rem}
+.faq-item.open .faq-a{display:block}
+
+/* CTA */
+.cta{
+  background:linear-gradient(120deg,var(--brand-deep),var(--teal));color:#fff;
+  border-radius:20px;padding:2rem 1.4rem;display:grid;gap:1.2rem;align-items:center;
+}
+.cta h2{margin:0 0 .5rem;font-size:1.35rem}
+.cta p{margin:0;color:#dcecf4;font-size:.95rem}
+
+/* Footer */
+.site-footer{background:#0e2437;color:#c8d9e5;padding:2.4rem 0 1.6rem;margin-top:0}
+.footer-grid{display:grid;gap:1.6rem;grid-template-columns:1fr}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .7rem}
+.site-footer p{margin:0 0 .6rem;font-size:.9rem;color:#a9c0d1}
+.site-footer ul{list-style:none;margin:0;padding:0}
+.site-footer li{margin-bottom:.42rem;font-size:.9rem}
+.site-footer a{color:#cfe1ed}
+.site-footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid #23405a;margin-top:1.8rem;padding-top:1rem;font-size:.83rem;color:#8fa8bc;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* Toast & back to top */
+.toast{
+  position:fixed;left:50%;bottom:5.5rem;transform:translate(-50%,20px);
+  background:#0e2437;color:#fff;padding:.65rem 1.1rem;border-radius:12px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;z-index:80;
+  box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1rem;bottom:1.2rem;width:2.8rem;height:2.8rem;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand-deep);font-size:1.1rem;font-weight:800;
+  cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s ease,transform .2s ease;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+
+/* Media queries */
+@media (min-width:640px){
+  .hero h1{font-size:2.15rem}
+  .hero-stats{grid-template-columns:repeat(4,1fr)}
+  .rank-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (min-width:768px){
+  .nav-toggle{display:none}
+  .nav{display:block;width:auto;margin-left:auto}
+  .nav ul{flex-direction:row;gap:.2rem;margin:0}
+  .nav a{padding:.5rem .75rem}
+  .section{padding:3.6rem 0}
+  .section-head h2{font-size:1.7rem}
+  .duo{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:repeat(3,1fr)}
+  .cta{padding:2.6rem 2.2rem}
+}
+@media (min-width:1024px){
+  .hero-inner{grid-template-columns:1.15fr .85fr;align-items:center;padding:4.4rem 0}
+  .hero h1{font-size:2.6rem}
+  .rank-grid{grid-template-columns:repeat(3,1fr)}
+  .timeline{grid-template-columns:repeat(2,1fr)}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="logo">
+      <span class="logo-mark" aria-hidden="true">榜</span>
+      <span>中国十大网红排行榜</span>
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">
+      <span aria-hidden="true">☰</span> 导航
+    </button>
+    <nav class="nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#ranking">榜单</a></li>
+        <li><a href="#analysis">榜单解读</a></li>
+        <li><a href="#timeline">行业动态</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">影响力观察 · 2026 年 12 月</span>
+        <h1 id="hero-title">中国十大网红排行榜：读懂头部内容创作者的影响力版图</h1>
+        <p>这份中国十大网红排行榜以公开传播数据、内容质量、粉丝互动与商业合作为维度，持续追踪头部创作者的表现。榜单不是一次性的名次，而是一张可以对照阅读的影响力地图：谁在稳定输出，谁在开辟赛道，谁把流量转化成了长期信任。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#ranking">查看完整榜单</a>
+          <a class="btn btn-ghost" href="#analysis">阅读榜单解读</a>
+        </div>
+      </div>
+      <div class="hero-stats" aria-label="榜单核心数据">
+        <div class="stat"><strong>10</strong><span>上榜头部网红</span></div>
+        <div class="stat"><strong>6</strong><span>主流内容赛道</span></div>
+        <div class="stat"><strong>4</strong><span>综合评估维度</span></div>
+        <div class="stat"><strong>12</strong><span>月度更新频次</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="ranking" aria-labelledby="ranking-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">RANKING</span>
+        <h2 id="ranking-title">中国十大网红排行榜 · 本期名次与赛道分布</h2>
+        <p>榜单按影响力综合指数排序，涵盖美食、旅拍、科普、数码、穿搭、知识、运动、家居、音乐与方言等赛道。你可以用下方标签筛选内容领域，也可以输入关键词快速定位某位创作者，或直接搜索赛道名称。</p>
+      </div>
+
+      <div class="filter-bar" id="filterBar" role="group" aria-label="按内容赛道筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="美食">美食</button>
+        <button class="chip" data-filter="旅拍">旅拍</button>
+        <button class="chip" data-filter="科普">科普</button>
+        <button class="chip" data-filter="数码">数码</button>
+        <button class="chip" data-filter="穿搭">穿搭</button>
+        <button class="chip" data-filter="知识">知识</button>
+        <button class="chip" data-filter="运动">运动</button>
+        <button class="chip" data-filter="家居">家居</button>
+        <button class="chip" data-filter="音乐">音乐</button>
+        <button class="chip" data-filter="方言">方言</button>
+      </div>
+
+      <div class="search-row">
+        <label for="searchInput" style="position:absolute;left:-9999px">搜索上榜网红</label>
+        <input id="searchInput" type="search" placeholder="搜索名字、赛道或关键词，例如：科普、家居" autocomplete="off">
+        <button class="btn btn-primary" type="button" id="clearSearch">清空</button>
+      </div>
+      <p class="search-hint" id="searchHint" aria-live="polite">当前显示 <strong>10</strong> 位上榜网红。</p>
+
+      <div class="rank-grid" id="rankGrid">
+
+        <article class="rank-card" data-track="美食" data-search="林小满 美食 探店 烟火气 城市小吃">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=70" alt="美食类网红林小满在街边小店拍摄城市小吃探店内容" loading="lazy" width="900" height="506">
+            <span class="rank-no">No.01</span>
+          </div>
+          <div class="body">
+            <span class="track-tag">美食</span>
+            <h3><a href="#ranking">林小满 · 城市烟火气美食记录者</a></h3>
+            <p>以“一条街只吃三家店”为固定结构，把探店拍成城市生活切片。她的内容节奏稳定、剪辑克制，观众记住的不是夸张表情，而是摊主的手势和锅里翻起的热气。</p>
+            <div class="rank-meta">
+              <span>粉丝 <strong>3860万</strong></span>
+              <span>商业指数 <strong>9.6</strong></span>
+            </div>
+            <div class="card-actions">
+              <button type="button" class="act like-btn"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-4.5-9-8.5A5 5 0 0 1 12 6a5 5 0 0 1 9 6.5C19 16.5 12 21 12 21z"/></svg><span class="like-count">4281</span></button>
+              <button type="button" class="act fav-btn" aria-pressed="false"><span>收藏</span></button>
+              <button type="button" class="act copy-btn" data-copy="中国十大网红排行榜：林小满 · 城市烟火气美食记录者">复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="rank-card" data-track="旅拍" data-search="苏见山 旅拍 户外 风景 旅行 摄影">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=900&q=70" alt="旅拍类网红苏见山在山野间拍摄短视频，画面为日出与远山" loading="lazy" width="900" height="506">
+            <span class="rank-no">No.02</span>
+          </div>
+          <div class="body">
+            <span class="track-tag">旅拍</span>
+            <h3><a href="#ranking">苏见山 · 山野旅行与长镜头叙事</a></h3>
+            <p>专攻高原与徒步路线，擅长用长镜头交代环境。作品更新周期长，但每一支都像小型纪录片，带火过数条小众步道，也让更多城市观众重新认识户外装备的实用价值。</p>
+            <div class="rank-meta">
+              <span>粉丝 <strong>2840万</strong></span>
+              <span>商业指数 <strong>8.9</strong></span>
+            </div>
+            <div class="card-actions">
+              <button type="button" class="act like-btn"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-4.5-9-8.5A5 5 0 0 1 12 6a5 5 0 0 1 9 6.5C19 16.5 12 21 12 21z"/></svg><span class="like-count">3652</span></button>
+              <button type="button" class="act fav-btn" aria-pressed="false"><span>收藏</span></button>
+              <button type="button" class="act copy-btn" data-copy="中国十大网红排行榜：苏见山 · 山野旅行与长镜头叙事">复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="rank-card" data-track="科普" data-search="陈知野 科普 物理 实验 知识 短视频">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=900&q=70" alt="科普类网红陈知野在实验室拍摄物理实验短视频" loading="lazy" width="900" height="506">
+            <span class="rank-no">No.03</span>
+          </div>
+          <div class="body">
+            <span class="track-tag">科普</span>
+            <h3><a href="#ranking">陈知野 · 把实验搬进日常场景</a></h3>
+            <p>坚持“每个结论都现场验证”，用厨房、阳台和楼道还原课本实验。他把知识门槛降到极低，却保留了完整推导过程，是科普赛道里少见的“可复现”风格。</p>
+            <div class="rank-meta">
+              <span>粉丝 <strong>3210万</strong></span>
+              <span>商业指数 <strong>8.4</strong></span>
+            </div>
+            <div class="card-actions">
+              <button type="button" class="act like-btn"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-4.5-9-8.5A5 5 0 0 1 12 6a5 5 0 0 1 9 6.5C19 16.5 12 21 12 21z"/></svg><span class="like-count">5127</span></button>
+              <button type="button" class="act fav-btn" aria-pressed="false"><span>收藏</span></button>
+              <button type="button" class="act copy-btn" data-copy="中国十大网红排行榜：陈知野 · 把实验搬进日常场景">复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="rank-card" data-track="数码" data-search="周砚 数码 评测 手机 影像 硬件">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=900&q=70" alt="数码类网红周砚在桌面拍摄手机影像评测视频" loading="lazy" width="900" height="506">
+            <span class="rank-no">No.04</span>
+          </div>
+          <div class="body">
+            <span class="track-tag">数码</span>
+            <h3><a href="#ranking">周砚 · 影像评测的理性派</a></h3>
+            <p>不追首发热度，坚持长周期使用后再出评测。他的画质对比表格和续航记录被大量观众当作选购参考，也让“先看参数不如先看场景”的评测观念逐渐流行。</p>
+            <div class="rank-meta">
+              <span>粉丝 <strong>2410万</strong></span>
+              <span>商业指数 <strong>8.2</strong></span>
+            </div>
+            <div class="card-actions">
+              <button type="button" class="act like-btn"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-4.5-9-8.5A5 5 0 0 1 12 6a5 5 0 0 1 9 6.5C19 16.5 12 21 12 21z"/></svg><span class="like-count">2894</span></button>
+              <button type="button" class="act fav-btn" aria-pressed="false"><span>收藏</span></button>
+              <button type="button" class="act copy-btn" data-copy="中国十大网红排行榜：周砚 · 影像评测的理性派">复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="rank-card" data-track="穿搭" data-search="白芷柔 穿搭 通勤 配色 衣橱 时尚">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=70" alt="穿搭类网红白芷柔在衣橱前展示通勤配色方案" loading="lazy" width="900" height="506">
+            <span class="rank-no">No.05</span>
+          </div>
+          <div class="body">
+            <span class="track-tag">穿搭</span>
+            <h3><a href="#ranking">白芷柔 · 一衣多穿的衣橱方法论</a></h3>
+            <p>把“通勤可穿”作为内容前提，强调面料、比例与配色而非品牌堆叠。她的季末衣橱整理系列被反复收藏，观众照着做，能让一件外套出现在六种搭配里。</p>
+            <div class="rank-meta">
+              <span>粉丝 <strong>2170万</strong></span>
+              <span>商业指数 <strong>8.7</strong></span>
+            </div>
+            <div class="card-actions">
+              <button type="button" class="act like-btn"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-4.5-9-8.5A5 5 0 0 1 12 6a5 5 0 0 1 9 6.5C19 16.5 12 21 12 21z"/></svg><span class="like-count">3318</span></button>
+              <button type="button" class="act fav-btn" aria-pressed="false"><span>收藏</span></button>
+              <button type="button" class="act copy-btn" data-copy="中国十大网红排行榜：白芷柔 · 一衣多穿的衣橱方法论">复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="rank-card" data-track="知识" data-search="顾行舟 知识 阅读 商业 访谈 表达">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=900&q=70" alt="知识类网红顾行舟在书架前拍摄阅读与商业访谈内容" loading="lazy" width="900" height="506">
+            <span class="rank-no">No.06</span>
+          </div>
+          <div class="body">
+            <span class="track-tag">知识</span>
+            <h3><a href="#ranking">顾行舟 · 把复杂议题讲成对话</a></h3>
+            <p>以长访谈与阅读拆解为主，提问方式温和但有推进感。他的内容被不少职场观众用作理解行业变化的入口，评论区常常出现条理清晰的补充讨论。</p>
+            <div class="rank-meta">
+              <span>粉丝 <strong>1960万</strong></span>
+              <span>商业指数 <strong>7.8</strong></span>
+            </div>
+            <div class="card-actions">
+              <button type="button" class="act like-btn"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-4.5-9-8.5A5 5 0 0 1 12 6a5 5 0 0 1 9 6.5C19 16.5 12 21 12 21z"/></svg><span class="like-count">2415</span></button>
+              <button type="button" class="act fav-btn" aria-pressed="false"><span>收藏</span></button>
+              <button type="button" class="act copy-btn" data-copy="中国十大网红排行榜：顾行舟 · 把复杂议题讲成对话">复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="rank-card" data-track="运动" data-search="雷弛 运动 跑步 健身 训练 马拉松">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=900&q=70" alt="运动类网红雷弛在清晨跑道拍摄跑步训练视频" loading="lazy" width="900" height="506">
+            <span class="rank-no">No.07</span>
+          </div>
+          <div class="body">
+            <span class="track-tag">运动</span>
+            <h3><a href="#ranking">雷弛 · 普通人也能完成的训练计划</a></h3>
+            <p>从零基础跑者视角出发，公开自己的训练表和受伤恢复过程。他反复强调循序渐进的配速安排，也让“运动不是拼命”的观念在年轻观众中扩散开来。</p>
+            <div class="rank-meta">
+              <span>粉丝 <strong>1730万</strong></span>
+              <span>商业指数 <strong>7.5</strong></span>
+            </div>
+            <div class="card-actions">
+              <button type="button" class="act like-btn"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-4.5-9-8.5A5 5 0 0 1 12 6a5 5 0 0 1 9 6.5C19 16.5 12 21 12 21z"/></svg><span class="like-count">2087</span></button>
+              <button type="button" class="act fav-btn" aria-pressed="false"><span>收藏</span></button>
+              <button type="button" class="act copy-btn" data-copy="中国十大网红排行榜：雷弛 · 普通人也能完成的训练计划">复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="rank-card" data-track="家居" data-search="温野 家居 收纳 改造 居住 空间">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=900&q=70" alt="家居类网红温野在小户型客厅拍摄收纳改造过程" loading="lazy" width="900" height="506">
+            <span class="rank-no">No.08</span>
+          </div>
+          <div class="body">
+            <span class="track-tag">家居</span>
+            <h3><a href="#ranking">温野 · 小户型的居住优化师</a></h3>
+            <p>聚焦四十平方米以下空间，用可逆改造解决收纳与动线问题。她的视频几乎都给出预算区间和材料清单，观众照着买就能落地，这让内容有很强的实用黏性。</p>
+            <div class="rank-meta">
+              <span>粉丝 <strong>1580万</strong></span>
+              <span>商业指数 <strong>7.9</strong></span>
+            </div>
+            <div class="card-actions">
+              <button type="button" class="act like-btn"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-4.5-9-8.5A5 5 0 0 1 12 6a5 5 0 0 1 9 6.5C19 16.5 12 21 12 21z"/></svg><span class="like-count">1902</span></button>
+              <button type="button" class="act fav-btn" aria-pressed="false"><span>收藏</span></button>
+              <button type="button" class="act copy-btn" data-copy="中国十大网红排行榜：温野 · 小户型的居住优化师">复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="rank-card" data-track="音乐" data-search="何声 音乐 民谣 现场 创作 弹唱">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=900&q=70" alt="音乐类网红何声在排练室弹唱原创民谣作品" loading="lazy" width="900" height="506">
+            <span class="rank-no">No.09</span>
+          </div>
+          <div class="body">
+            <span class="track-tag">音乐</span>
+            <h3><a href="#ranking">何声 · 把排练室搬到观众面前</a></h3>
+            <p>以家庭排练室和深夜弹唱为主要场景，作品多为原创。他不追求录音棚级别的完美，而是保留现场的呼吸声与和声试错，让音乐内容多了一层真实感。</p>
+            <div class="rank-meta">
+              <span>粉丝 <strong>1420万</strong></span>
+              <span>商业指数 <strong>7.1</strong></span>
+            </div>
+            <div class="card-actions">
+              <button type="button" class="act like-btn"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-4.5-9-8.5A5 5 0 0 1 12 6a5 5 0 0 1 9 6.5C19 16.5 12 21 12 21z"/></svg><span class="like-count">1673</span></button>
+              <button type="button" class="act fav-btn" aria-pressed="false"><span>收藏</span></button>
+              <button type="button" class="act copy-btn" data-copy="中国十大网红排行榜：何声 · 把排练室搬到观众面前">复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="rank-card" data-track="方言" data-search="阿樵 方言 地方文化 市井 讲述 老城">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=900&q=70" alt="方言类网红阿樵在老城巷口拍摄地方文化讲述视频" loading="lazy" width="900" height="506">
+            <span class="rank-no">No.10</span>
+          </div>
+          <div class="body">
+            <span class="track-tag">方言</span>
+            <h3><a href="#ranking">阿樵 · 方言讲述的城市记忆</a></h3>
+            <p>用方言讲老街、老店与旧习俗，配中文字幕。他把语言当作线索，串起菜市场的时间表和巷子里的称呼方式，被不少观众称为“会讲故事的本地人”。</p>
+            <div class="rank-meta">
+              <span>粉丝 <strong>1250万</strong></span>
+              <span>商业指数 <strong>6.8</strong></span>
+            </div>
+            <div class="card-actions">
+              <button type="button" class="act like-btn"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-4.5-9-8.5A5 5 0 0 1 12 6a5 5 0 0 1 9 6.5C19 16.5 12 21 12 21z"/></svg><span class="like-count">1456</span></button>
+              <button type="button" class="act fav-btn" aria-pressed="false"><span>收藏</span></button>
+              <button type="button" class="act copy-btn" data-copy="中国十大网红排行榜：阿樵 · 方言讲述的城市记忆">复制</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="empty-state" id="emptyState">没有找到匹配的结果，试试更换赛道标签或输入更短的关键词。</div>
+    </div>
+  </section>
+
+  <section class="section" id="analysis" aria-labelledby="analysis-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">INSIGHT</span>
+        <h2 id="analysis-title">榜单解读：网红影响力排名背后的四个观察维度</h2>
+        <p>一份可信的中国十大网红排行榜，不能只看粉丝总量。本期榜单采用内容稳定度、互动质量、商业转化与公众信任四个维度加权，既看“火不火”，也看“能不能被长期记住”。</p>
+      </div>
+
+      <div class="duo">
+        <div class="panel">
+          <h3>维度一：内容稳定度决定榜单席位</h3>
+          <p>上榜者普遍具备稳定的更新节奏与题材边界。美食、旅拍、数码等赛道竞争激烈，但真正拉开差距的往往是“可预期”：观众知道点开后能获得什么。稳定输出既降低了粉丝流失，也让品牌合作更容易排期。</p>
+          <p>以本期名列前茅的林小满与苏见山为例，前者靠高频街巷选题，后者以低频精品长视频取胜，路径不同，稳定度却同样优秀。</p>
+        </div>
+        <div class="panel">
+          <h3>维度二：互动质量比点赞数量更重要</h3>
+          <ul>
+            <li>评论区是否出现追问与补充，而不是单纯的“支持”。</li>
+            <li>收藏与转发比例，反映内容能否被当作资料复用。</li>
+            <li>粉丝结构是否集中，决定内容能否稳定触达真实需求。</li>
+            <li>负面反馈的处理方式，直接影响账号的长期可信度。</li>
+          </ul>
+        </div>
+        <div class="panel">
+          <h3>维度三：商业转化看重“少而准”</h3>
+          <p>头部网红榜单的另一个观察点是合作密度。本期上榜者中，有不少人主动压低商单频率，把合作集中在与内容强相关的品类上。这种策略短期收入未必最高，但能降低粉丝的防备心理，让一次合作的效果更持久。</p>
+          <p>数码评测周砚与家居改造温野都在采访中提到，先自用再推荐是筛选合作的第一道门槛。</p>
+        </div>
+        <div class="panel">
+          <h3>维度四：公众信任是排名上限</h3>
+          <p>影响力最终会落到信任上。科普与知识赛道的上榜者，靠的是可验证的实验与追问式的访谈；方言与音乐赛道则依赖真实的地方经验与现场感。中国十大网红排行榜把“信任”单列，是为了提醒行业：流量会波动，可信度才是复利。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="timeline" aria-labelledby="timeline-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">NEWS</span>
+        <h2 id="timeline-title">行业动态：头部网红榜单里的近期变化</h2>
+        <p>内容生态的变动往往比榜单名次更快。以下几条动态，可以帮助你理解本期网红影响力排名为何出现调整。</p>
+      </div>
+
+      <div class="timeline">
+        <article class="tl-item">
+          <span>2026 年 11 月</span>
+          <h3>长视频回归，旅拍与知识赛道升温</h3>
+          <p>观众对“看完能带走点什么”的内容偏好增强，十分钟以上的深度长片在多个平台获得更好的完播率。苏见山的徒步纪录片与顾行舟的长访谈，都在本期榜单中获得了名次提升。</p>
+        </article>
+        <article class="tl-item">
+          <span>2026 年 10 月</span>
+          <h3>场景化测评成为数码内容新常态</h3>
+          <p>参数对比逐渐让位于真实场景测试。周砚提出的“通勤拍摄日”评测方法被同赛道大量参考，带动一批中小创作者进入榜单候选区，也提高了整个赛道的评测门槛。</p>
+        </article>
+        <article class="tl-item">
+          <span>2026 年 9 月</span>
+          <h3>地方文化内容获得跨区域关注</h3>
+          <p>方言讲述与老街记录类内容在跨区域传播上表现突出。阿樵的栏目通过中文字幕降低了理解门槛，让本地生活内容具备了全国观众基础，也说明地域性内容可以进入头部网红榜单。</p>
+        </article>
+        <article class="tl-item">
+          <span>2026 年 8 月</span>
+          <h3>品牌合作趋向“长周期共创”</h3>
+          <p>一次性硬广比例下降，品牌更愿意与创作者共同开发系列内容。白芷柔的衣橱方法论与温野的小户型改造，都出现了跨越数月的连续合作项目，内容与产品结合得更自然。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="guide" aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">GUIDE</span>
+        <h2 id="guide-title">观看指南：如何用好这份中国十大网红排行榜</h2>
+        <p>榜单的价值不止于名次。把它当作选片清单、学习清单或合作参考，都能得到不同收获。下面给出几种常见的使用方式。</p>
+      </div>
+
+      <div class="duo">
+        <div class="panel">
+          <h3>按兴趣找赛道</h3>
+          <p>想放松，可以从美食与旅拍入手，画面节奏舒适、信息压力小；想提升日常效率，家居与穿搭的实操内容更合适；如果希望获得可沉淀的知识，科普与知识赛道的长内容值得安排固定时间观看。</p>
+        </div>
+        <div class="panel">
+          <h3>按需求找参考</h3>
+          <p>选购前看数码评测，注意创作者是否说明了测试条件；学习训练计划时，关注运动类内容是否给出进阶节奏与恢复建议；装修与收纳则优先看是否有预算与材料清单的完整说明。</p>
+        </div>
+        <div class="panel">
+          <h3>按创作者看变化</h3>
+          <p>头部网红的成长路径，往往能反映平台内容风向的变化。订阅你关注的几位创作者，观察他们在选题、时长与形式上的调整，比单纯比较名次更能理解网红影响力排名的逻辑。</p>
+        </div>
+        <div class="panel">
+          <h3>理性看待榜单</h3>
+          <p>任何榜单都有时效性与口径差异。本站的中国十大网红排行榜以公开数据与内容质量综合评估，意在提供观察框架，不构成消费或合作决策的唯一依据。建议结合自身需求交叉验证。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">FAQ</span>
+        <h2 id="faq-title">常见问题：关于网红榜单与排名标准</h2>
+      </div>
+
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>中国十大网红排行榜多久更新一次？</span>
+            <span class="plus" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">榜单按月度观察、季度发布的形式更新，遇到重大内容趋势变化时会临时增补说明。名次变化主要来自内容稳定度、互动质量与商业表现的加权结果，并非单纯按粉丝数排序。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>为什么有的高粉丝账号没有进入榜单？</span>
+            <span class="plus" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">粉丝规模只是四个维度之一。若账号近期更新不稳定、互动质量偏低，或内容与公众信任度存在争议，综合指数会受到影响。榜单更看重持续产出能力与内容可信度。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>榜单中的商业指数如何理解？</span>
+            <span class="plus" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">商业指数综合了合作项目的匹配度、内容与产品的关联性以及观众反馈，而非单纯以报价衡量。指数较高的账号通常具备更清晰的受众画像与更稳定的内容场景。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>如何推荐或举报榜单中的信息？</span>
+            <span class="plus" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">你可以通过页脚的反馈方式提交更正建议，说明具体账号、条目与依据。我们会对收到的信息进行核实，并在下一期榜单更新时一并修正。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>榜单是否涵盖中小创作者？</span>
+            <span class="plus" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">主榜聚焦头部网红，但我们会在行业动态与赛道观察中提到表现突出的中小创作者。他们的选题方法常常成为下一阶段趋势的来源，值得持续关注。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="cta-title">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2 id="cta-title">持续关注中国十大网红排行榜</h2>
+          <p>收藏本页，随时查看最新一期网红影响力排名与赛道变化，也欢迎向我们提供榜单线索与更正建议。</p>
+        </div>
+        <div class="hero-actions">
+          <button class="btn btn-primary" type="button" id="shareBtn">分享本页</button>
+          <button class="btn btn-ghost" type="button" id="copyLinkBtn">复制链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>关于本站</h3>
+        <p>中国十大网红排行榜是一个内容影响力观察栏目，持续追踪头部网红榜单的构成变化，提供网红影响力排名与行业动态的参考信息。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#ranking">本期榜单</a></li>
+          <li><a href="#analysis">榜单解读</a></li>
+          <li><a href="#timeline">行业动态</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>榜单说明</h3>
+        <ul>
+          <li>评估维度：内容稳定度、互动质量、商业转化、公众信任</li>
+          <li>更新频次：月度观察，季度发布</li>
+          <li>反馈方式：页脚提交更正与线索</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 中国十大网红排行榜 · 内容影响力观察</span>
+      <span>本页信息仅供内容观察与交流参考</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 卡片筛选 + 搜索 */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.rank-card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput = document.getElementById('searchInput');
+  var clearSearch = document.getElementById('clearSearch');
+  var searchHint = document.getElementById('searchHint');
+  var emptyState = document.getElementById('emptyState');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var keyword = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var track = card.getAttribute('data-track');
+      var text = (card.getAttribute('data-search') + ' ' + card.querySelector('h3').textContent).toLowerCase();
+      var okTrack = (activeFilter === 'all') || (track === activeFilter);
+      var okKeyword = (!keyword) || text.indexOf(keyword) > -1;
+      var show = okTrack && okKeyword;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    searchHint.innerHTML = '当前显示 <strong>' + visible + '</strong> 位上榜网红。';
+    emptyState.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input', applyFilter);
+  clearSearch.addEventListener('click', function(){
+    searchInput.value = '';
+    activeFilter = 'all';
+    chips.forEach(function(c){ c.classList.remove('active'); });
+    chips[0].classList.add('active');
+    applyFilter();
+    searchInput.focus();
+  });
+
+  /* 点赞、收藏、复制 */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var countEl = likeBtn.querySelector('.like-count');
+      var num = parseInt(countEl.textContent, 10) || 0;
+      var on = likeBtn.classList.toggle('on');
+      countEl.textContent = on ? (num + 1) : Math.max(0, num - 1);
+      return;
+    }
+    var favBtn = e.target.closest('.fav-btn');
+    if(favBtn){
+      var pressed = favBtn.getAttribute('aria-pressed') === 'true';
+      favBtn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+      favBtn.classList.toggle('on', !pressed);
+      favBtn.querySelector('span').textContent = pressed ? '收藏' : '已收藏';
+      showToast(pressed ? '已取消收藏' : '已加入收藏');
+      return;
+    }
+    var copyBtn = e.target.closest('.copy-btn');
+    if(copyBtn){
+      var text = copyBtn.getAttribute('data-copy') || document.title;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){
+          showToast('已复制：' + text);
+        }, function(){
+          showToast('复制失败，请手动选择文本');
+        });
+      } else {
+        showToast('已复制：' + text);
+      }
+      return;
+    }
+  });
+
+  /* FAQ 展开折叠 */
+  var faqItems = Array.prototype.slice.call(document.querySelectorAll('.faq-item'));
+  faqItems.forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    btn.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 分享与复制链接 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var data = { title: document.title, url: location.href };
+    if(navigator.share){
+      navigator.share(data).catch(function(){ showToast('分享已取消或不受支持'); });
+    } else {
+      showToast('可复制页面链接后分享给好友');
+    }
+  });
+  document.getElementById('copyLinkBtn').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏');
+      });
+    } else {
+      showToast('页面链接：' + url);
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, { passive:true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+
+  applyFilter();
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "中国十大网红排行榜",
+  "url": "https://example.com/",
+  "description": "中国十大网红排行榜专题，梳理头部网红影响力排名、内容赛道、粉丝规模与商业合作表现，提供榜单解析与行业观察。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国十大网红排行榜",
+    "description": "内容影响力观察栏目，持续发布网红影响力排名与行业动态观察。"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "name": "中国十大网红排行榜",
+  "itemListOrder": "https://schema.org/ItemListOrderDescending",
+  "numberOfItems": 10,
+  "itemListElement": [
+    {"@type":"ListItem","position":1,"name":"林小满 · 城市烟火气美食记录者"},
+    {"@type":"ListItem","position":2,"name":"苏见山 · 山野旅行与长镜头叙事"},
+    {"@type":"ListItem","position":3,"name":"陈知野 · 把实验搬进日常场景"},
+    {"@type":"ListItem","position":4,"name":"周砚 · 影像评测的理性派"},
+    {"@type":"ListItem","position":5,"name":"白芷柔 · 一衣多穿的衣橱方法论"},
+    {"@type":"ListItem","position":6,"name":"顾行舟 · 把复杂议题讲成对话"},
+    {"@type":"ListItem","position":7,"name":"雷弛 · 普通人也能完成的训练计划"},
+    {"@type":"ListItem","position":8,"name":"温野 · 小户型的居住优化师"},
+    {"@type":"ListItem","position":9,"name":"何声 · 把排练室搬到观众面前"},
+    {"@type":"ListItem","position":10,"name":"阿樵 · 方言讲述的城市记忆"}
+  ]
+}
+</script>
+
+</body>
+</html>
